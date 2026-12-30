@@ -1,0 +1,8 @@
+{
+  "name": "simple-login-products",
+  "version": "1.0.0",
+  "description": "HTML/CSS/JS login and registration site with in-memory temporary storage",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}

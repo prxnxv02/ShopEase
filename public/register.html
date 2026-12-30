@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopLite | Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <h1>Create Account</h1>
+    <p class="subtitle">Join ShopLite in a few seconds.</p>
+    <form id="registerForm">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" placeholder="Your name" required autocomplete="name">
+      <label for="username">Username</label>
+      <input id="username" name="username" placeholder="your_username" required maxlength="30" autocomplete="username">
+      <small>Letters, numbers, periods and underscores only. No spaces.</small>
+      <label for="phone">Phone Number</label>
+      <input id="phone" name="phone" type="tel" placeholder="10-digit phone number" required maxlength="10">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" placeholder="At least 8 characters" required minlength="8" autocomplete="new-password">
+      <button type="submit">Register</button>
+    </form>
+    <p id="message" class="message"></p>
+    <p class="switch">Already registered? <a href="index.html">Log in</a></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
